@@ -1,0 +1,21 @@
+name: flet_wvr
+description: Flet FletWvr control
+repository: https://github.com/MyGithubAccount/flet-wvr/src/flutter/flet_wvr
+version: 0.1.0
+homepage: https://github.com/MyGithubAccount/flet-wvr
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+  flutter: ">=1.17.0"
+
+dependencies:
+  flet: 0.28.3
+  flutter:
+    sdk: flutter
+  re_editor: ^0.7.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  

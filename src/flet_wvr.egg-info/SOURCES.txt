@@ -1,0 +1,17 @@
+README.md
+pyproject.toml
+src/flet_wvr/__init__.py
+src/flet_wvr/flet_wvr.py
+src/flet_wvr.egg-info/PKG-INFO
+src/flet_wvr.egg-info/SOURCES.txt
+src/flet_wvr.egg-info/dependency_links.txt
+src/flet_wvr.egg-info/requires.txt
+src/flet_wvr.egg-info/top_level.txt
+src/flutter/flet_wvr/CHANGELOG.md
+src/flutter/flet_wvr/LICENSE
+src/flutter/flet_wvr/README.md
+src/flutter/flet_wvr/pubspec.lock
+src/flutter/flet_wvr/pubspec.yaml
+src/flutter/flet_wvr/lib/flet_wvr.dart
+src/flutter/flet_wvr/lib/src/create_control.dart
+src/flutter/flet_wvr/lib/src/flet_wvr.dart
